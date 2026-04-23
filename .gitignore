@@ -1,0 +1,66 @@
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.hypothesis/
+
+# ---- Packaging / build ----
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# ---- Virtual environments ----
+.venv/
+venv/
+env/
+ENV/
+
+# ---- Test / coverage ----
+.coverage
+.coverage.*
+htmlcov/
+
+# ---- Runtime / logs ----
+*.log
+logs/
+
+# ---- Environment / secrets ----
+.env
+.env.*
+!.env.example
+
+# ---- Streamlit ----
+.streamlit/secrets.toml
+
+# ---- Database / local data ----
+*.sqlite
+*.sqlite3
+
+# ---- Media pipeline outputs ----
+output/
+artifact_cache/
+tmp/
+temp/
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.flac
+*.mkv
+*.png
+*.jpg
+*.jpeg
