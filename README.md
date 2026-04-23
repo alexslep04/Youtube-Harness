@@ -56,4 +56,4 @@ streamlit run apps/dashboard/app.py
 ## Notes
 
 - This is intentionally a **high-level executable outline**, not full production logic.
-- Each agent stage is represented and can be expanded with MCP integrations (Exa, Fal.ai, ElevenLabs, FFmpeg).
+- Each agent stage is represented and can be expanded with provider integrations (Exa, Google TTS, Google VEO, FFmpeg).
